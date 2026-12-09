@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+release/
+.vite/
+*.log
+npm-debug.log*
+.env
+.env.local
+.DS_Store
+Thumbs.db
+coverage/
